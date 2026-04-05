@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Corizon Game Lab</title>
+
+<style>
+body {
+    margin: 0;
+    background: #050505;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* PHONE */
+.phone {
+    width: 360px;
+    height: 640px;
+    background: #0a0a0a;
+    border-radius: 25px;
+    box-shadow: 0 0 40px red;
+    overflow-y: auto;
+}
+
+/* HEADER */
+.header {
+    padding: 15px;
+    text-align: center;
+    color: white;
+    font-size: 18px;
+    text-shadow: 0 0 10px red;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 15px;
+}
+
+/* BOX */
+.game {
+    height: 100px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.game:hover {
+    transform: scale(1.05);
+}
+
+/* COLORS */
+.steam { background:#1b2838; box-shadow:0 0 20px #00adee; }
+.epic { background:#2a003f; box-shadow:0 0 20px #a100ff; }
+.riot { background:#3a0000; box-shadow:0 0 20px red; }
+.ea { background:#111; box-shadow:0 0 20px #00ffcc; }
+.ubisoft { background:#001f2f; box-shadow:0 0 20px #00ccff; }
+.battle { background:#000814; box-shadow:0 0 20px #0099ff; }
+.gog { background:#1a0033; box-shadow:0 0 20px #cc00ff; }
+.xbox { background:#001a00; box-shadow:0 0 20px #00ff00; }
+.itch { background:#330000; box-shadow:0 0 20px #ff3333; }
+.rockstar { background:#1a1400; box-shadow:0 0 20px #ffcc00; }
+
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+
+    <div class="header">Corizon Game Lab</div>
+
+    <div class="grid">
+        <div class="game steam" onclick="openSite('steam')">Steam</div>
+        <div class="game epic" onclick="openSite('epic')">Epic Games</div>
+        <div class="game riot" onclick="openSite('riot')">Riot Client</div>
+        <div class="game ea" onclick="openSite('ea')">EA App</div>
+        <div class="game ubisoft" onclick="openSite('ubi')">Ubisoft</div>
+        <div class="game battle" onclick="openSite('battle')">Battle.net</div>
+        <div class="game gog" onclick="openSite('gog')">GOG Galaxy</div>
+        <div class="game xbox" onclick="openSite('xbox')">Xbox</div>
+        <div class="game itch" onclick="openSite('itch')">itch.io</div>
+        <div class="game rockstar" onclick="openSite('rockstar')">Rockstar</div>
+    </div>
+
+</div>
+
+<script>
+function openSite(app) {
+    const links = {
+        steam: "https://store.steampowered.com",
+        epic: "https://store.epicgames.com",
+        riot: "https://www.riotgames.com",
+        ea: "https://www.ea.com",
+        ubi: "https://ubisoftconnect.com",
+        battle: "https://www.blizzard.com",
+        gog: "https://www.gog.com",
+        xbox: "https://www.xbox.com",
+        itch: "https://itch.io",
+        rockstar: "https://www.rockstargames.com"
+    };
+
+    window.open(links[app], "_blank");
+}
+</script>
+
+</body>
+</html>
